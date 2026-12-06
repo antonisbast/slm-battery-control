@@ -1,0 +1,31 @@
+arm,claim,times made,true of the state %
+pr2f,no solar,13764,96.6
+pr2f,battery empty,9377,98.9
+pr2f,solar surplus,9232,94.1
+pr2f,battery full,6677,98.7
+pr2f,price high,4638,100.0
+pr2f,carbon mid,1132,100.0
+pr2f,carbon high,1009,100.0
+pr2f,price low,642,100.0
+pr2f,battery near full,313,98.7
+pr2f,carbon low,1,0.0
+base_cot,price low,12924,100.0
+base_cot,carbon high,8272,100.0
+base_cot,carbon mid,5892,100.0
+base_cot,carbon low,5083,89.9
+base_cot,price high,4849,99.9
+base_cot,battery near full,2807,99.5
+base_cot,battery full,2369,72.3
+base_cot,solar surplus,1527,98.6
+base_cot,battery empty,1083,100.0
+base_cot,no solar,546,99.8
+justify,price low,16563,100.0
+justify,carbon high,5117,100.0
+justify,price high,4632,100.0
+justify,carbon low,4589,99.3
+justify,battery near full,1119,97.7
+justify,battery empty,931,98.7
+justify,solar surplus,925,82.6
+justify,carbon mid,282,100.0
+justify,battery full,242,81.8
+justify,no solar,231,99.6

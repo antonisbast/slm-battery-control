@@ -1,0 +1,26 @@
+{
+ "step": 1200,
+ "bin_mode": 20,
+ "cot": false,
+ "cot_weight": 0.0,
+ "cot_style": "classic",
+ "dataset": "sac_merlin_distill_20260707_002108.jsonl",
+ "lr": 2e-05,
+ "probe_t0s": [
+  1440,
+  5808
+ ],
+ "probe_steps": 168,
+ "probe_buildings": [
+  0,
+  1,
+  2
+ ],
+ "sac_fingerprint": {
+  "charge": 36.904761904761905,
+  "idle": 32.63888888888889,
+  "disch": 30.456349206349202,
+  "timing": 0.7992517647594123
+ },
+ "max_new_tokens": 130
+}

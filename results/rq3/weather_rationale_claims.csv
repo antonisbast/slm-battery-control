@@ -1,0 +1,11 @@
+arm,claim,times made,true of the state %
+pr2f,no solar,13846,96.5
+pr2f,solar surplus,9000,94.4
+pr2f,battery empty,8693,99.3
+pr2f,battery full,7980,99.1
+pr2f,price high,4565,100.0
+pr2f,carbon mid,1187,100.0
+pr2f,carbon high,1097,100.0
+pr2f,price low,723,100.0
+pr2f,battery near full,417,100.0
+pr2f,carbon low,1,0.0

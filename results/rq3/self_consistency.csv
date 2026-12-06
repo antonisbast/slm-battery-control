@@ -1,0 +1,11 @@
+judge,criterion,n,qwk,identical
+kimi,grounding,50,0.858,0.92
+kimi,consistency,50,0.927,0.92
+kimi,soundness,50,0.677,0.74
+kimi,coverage,50,0.49,0.9
+kimi,acceptability,50,0.779,0.82
+deepseek,grounding,50,0.922,0.98
+deepseek,consistency,50,0.975,0.98
+deepseek,soundness,50,0.879,0.94
+deepseek,coverage,50,0.459,0.92
+deepseek,acceptability,50,0.932,0.96

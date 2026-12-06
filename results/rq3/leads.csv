@@ -1,0 +1,9 @@
+judge,over,grounding,consistency,soundness,coverage,acceptability
+claude,justify,-0.27,-0.26,0.28,1.21,0.13
+claude,base_cot,-0.23,-0.3,0.56,1.42,0.41
+kimi,justify,-0.35,-0.39,0.12,0.08,-0.05
+kimi,base_cot,-0.32,-0.31,0.22,-0.14,0.05
+deepseek,justify,-0.209,-0.2,0.32,0.17,0.25
+deepseek,base_cot,-0.17,-0.05,0.33,0.14,0.25
+median,justify,-0.23,-0.28,0.27,0.23,0.22
+median,base_cot,-0.22,-0.22,0.41,0.18,0.32

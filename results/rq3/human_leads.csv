@@ -1,0 +1,11 @@
+rater,over,criterion,lead,ci
+student,justify,grounding,0.0,"[-0.16, 0.16]"
+student,justify,consistency,-0.28,"[-0.56, -0.04]"
+student,justify,soundness,0.04,"[-0.20, 0.28]"
+student,justify,coverage,-0.04,"[-0.24, 0.16]"
+student,justify,acceptability,0.04,"[-0.20, 0.28]"
+student,base_cot,grounding,0.12,"[-0.12, 0.36]"
+student,base_cot,consistency,-0.24,"[-0.52, 0.00]"
+student,base_cot,soundness,0.24,"[-0.04, 0.52]"
+student,base_cot,coverage,0.16,"[-0.08, 0.44]"
+student,base_cot,acceptability,0.12,"[-0.16, 0.40]"

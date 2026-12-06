@@ -1,0 +1,25 @@
+{
+ "step": 1000,
+ "seed": 7,
+ "bin_mode": 10,
+ "n_tokens": 21,
+ "supervise_terminator": true,
+ "cot": false,
+ "cot_weight": 0.0,
+ "cot_style": "classic",
+ "dataset": "sac_merlin_distill_20260707_002108.jsonl",
+ "lr": 2e-05,
+ "epochs": 2,
+ "probe_t0s": [
+  1440,
+  5808
+ ],
+ "probe_steps": 168,
+ "probe_buildings": [
+  0,
+  1,
+  2
+ ],
+ "max_new_tokens": 130,
+ "gpu": "NVIDIA GB10"
+}

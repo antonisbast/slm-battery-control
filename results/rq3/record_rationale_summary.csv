@@ -1,0 +1,4 @@
+arm,answers,with rationale,rationale %,mean words,states an intent %,intent matches action %,negations per rationale
+pr2f,26277,26277,100.0,22.2,89.5,95.5,0.36
+base_cot,26277,26277,100.0,19.8,87.1,97.6,0.18
+justify,26277,24940,94.9,19.4,81.3,98.1,0.11

@@ -1,0 +1,32 @@
+# CPU environment (Python 3.12): the CityLearn baselines, the replays and every CPU script in
+# scripts/, as run for the thesis. Exact versions.
+#
+# The GPU stack is pinned separately:
+#   DGX Spark (all full-year runs):  spark/setup/requirements-spark-gpu.txt (+ setup_env.sh)
+#   Colab (notebooks 03/04/04b/08):  installed by each notebook's own install cell
+#
+# CityLearn 2.6.0b2 declares stale pins (gymnasium<=0.28.1, scikit-learn<=1.2.2); install it
+# with --no-deps after the rest:  pip install -r requirements.txt && pip install --no-deps citylearn==2.6.0b2
+
+# Simulator
+gymnasium==1.2.3
+scikit-learn==1.2.2
+simplejson==4.1.1        # imported by CityLearn, not pulled in by --no-deps
+# citylearn==2.6.0b2   (see the note above: --no-deps)
+
+# Numerics and data
+numpy==1.26.4
+pandas==3.0.2
+pyarrow==24.0.0
+scipy==1.17.1
+torch==2.11.0
+matplotlib==3.10.9
+PyYAML==6.0.3
+
+# API clients (rationale labels and judges); keys are read from a local .env
+anthropic==0.100.0
+requests==2.33.1
+python-dotenv==1.2.2
+
+# Experiment tracking
+wandb==0.26.1

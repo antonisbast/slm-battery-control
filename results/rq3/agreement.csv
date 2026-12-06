@@ -1,0 +1,6 @@
+criterion,qwk_claude_kimi,qwk_claude_kimi_ci,exact_claude_kimi,alpha_claude_kimi,qwk_claude_deepseek,qwk_claude_deepseek_ci,exact_claude_deepseek,alpha_claude_deepseek,qwk_kimi_deepseek,qwk_kimi_deepseek_ci,exact_kimi_deepseek,alpha_kimi_deepseek,alpha_3
+grounding,0.698,"[0.62, 0.76]",0.862,0.697,0.577,"[0.47, 0.67]",0.854,0.587,0.607,"[0.50, 0.70]",0.837,0.58,0.625
+consistency,0.731,"[0.66, 0.79]",0.845,0.761,0.575,"[0.48, 0.66]",0.782,0.546,0.685,"[0.61, 0.75]",0.8,0.695,0.668
+soundness,0.552,"[0.47, 0.62]",0.66,0.551,0.483,"[0.40, 0.56]",0.692,0.496,0.464,"[0.38, 0.54]",0.655,0.458,0.508
+coverage,0.018,"[-0.04, 0.08]",0.312,0.019,0.161,"[0.11, 0.21]",0.368,0.168,0.098,"[-0.02, 0.22]",0.842,0.096,0.093
+acceptability,0.499,"[0.43, 0.56]",0.59,0.479,0.503,"[0.42, 0.58]",0.682,0.5,0.417,"[0.33, 0.50]",0.65,0.402,0.471

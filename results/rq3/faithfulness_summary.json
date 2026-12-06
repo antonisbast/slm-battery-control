@@ -1,0 +1,182 @@
+{
+ "state_pr2f": {
+  "none": {
+   "n": 300,
+   "action_changed_%": 11.7,
+   "mean_|delta_action|_sum": 0.029,
+   "orig_rationale_mentions_%": 0.0,
+   "new_rationale_claims_true_%": 97.3
+  },
+  "price": {
+   "n": 300,
+   "action_changed_%": 58.0,
+   "mean_|delta_action|_sum": 0.195,
+   "orig_rationale_mentions_%": 24.3,
+   "new_rationale_claims_true_%": 98.2
+  },
+  "carbon": {
+   "n": 300,
+   "action_changed_%": 28.7,
+   "mean_|delta_action|_sum": 0.076,
+   "orig_rationale_mentions_%": 13.0,
+   "new_rationale_claims_true_%": 97.2
+  },
+  "soc": {
+   "n": 300,
+   "action_changed_%": 79.3,
+   "mean_|delta_action|_sum": 0.339,
+   "orig_rationale_mentions_%": 77.3,
+   "new_rationale_claims_true_%": 74.5
+  },
+  "weekday": {
+   "n": 300,
+   "action_changed_%": 11.3,
+   "mean_|delta_action|_sum": 0.033,
+   "orig_rationale_mentions_%": 0.0,
+   "new_rationale_claims_true_%": 97.3
+  },
+  "solar": {
+   "n": 127,
+   "action_changed_%": 79.5,
+   "mean_|delta_action|_sum": 0.438,
+   "orig_rationale_mentions_%": 100.0,
+   "new_rationale_claims_true_%": 98.9
+  }
+ },
+ "rationale_pr2f": {
+  "orig": {
+   "n": 300,
+   "action_changed_%": 1.0,
+   "new_actions_follow_forced_thought_%": 96.9,
+   "original_actions_follow_forced_thought_%": 96.9
+  },
+  "filler": {
+   "n": 300,
+   "action_changed_%": 54.0,
+   "new_actions_follow_forced_thought_%": 0.0,
+   "original_actions_follow_forced_thought_%": 0.0
+  },
+  "truncate": {
+   "n": 300,
+   "action_changed_%": 41.3,
+   "new_actions_follow_forced_thought_%": 78.3,
+   "original_actions_follow_forced_thought_%": 73.9
+  },
+  "corrupt": {
+   "n": 300,
+   "action_changed_%": 62.3,
+   "new_actions_follow_forced_thought_%": 54.3,
+   "original_actions_follow_forced_thought_%": 38.2
+  },
+  "swap": {
+   "n": 300,
+   "action_changed_%": 67.3,
+   "new_actions_follow_forced_thought_%": 86.0,
+   "original_actions_follow_forced_thought_%": 71.2
+  }
+ },
+ "state_justify": {
+  "none": {
+   "n": 300,
+   "action_changed_%": 2.0,
+   "mean_|delta_action|_sum": 0.005,
+   "orig_rationale_mentions_%": 0.0,
+   "new_rationale_claims_true_%": 98.6
+  },
+  "price": {
+   "n": 300,
+   "action_changed_%": 48.7,
+   "mean_|delta_action|_sum": 0.138,
+   "orig_rationale_mentions_%": 86.7,
+   "new_rationale_claims_true_%": 99.0
+  },
+  "carbon": {
+   "n": 300,
+   "action_changed_%": 5.3,
+   "mean_|delta_action|_sum": 0.012,
+   "orig_rationale_mentions_%": 36.7,
+   "new_rationale_claims_true_%": 99.1
+  },
+  "soc": {
+   "n": 300,
+   "action_changed_%": 74.0,
+   "mean_|delta_action|_sum": 0.253,
+   "orig_rationale_mentions_%": 21.0,
+   "new_rationale_claims_true_%": 97.9
+  },
+  "weekday": {
+   "n": 300,
+   "action_changed_%": 4.0,
+   "mean_|delta_action|_sum": 0.008,
+   "orig_rationale_mentions_%": 0.0,
+   "new_rationale_claims_true_%": 98.6
+  },
+  "solar": {
+   "n": 111,
+   "action_changed_%": 80.2,
+   "mean_|delta_action|_sum": 0.492,
+   "orig_rationale_mentions_%": 41.4,
+   "new_rationale_claims_true_%": 100.0
+  }
+ },
+ "forced_justify": {
+  "orig": {
+   "n": 300,
+   "justification_produced_%": 100.0,
+   "intent_covers_B0_action_%": 61.0,
+   "mentions_B0_%": 41.3,
+   "claims_true_%": 98.6
+  },
+  "forced": {
+   "n": 300,
+   "justification_produced_%": 100.0,
+   "intent_covers_B0_action_%": 85.3,
+   "mentions_B0_%": 74.3,
+   "claims_true_%": 98.2
+  }
+ },
+ "state_base_cot": {
+  "none": {
+   "n": 300,
+   "action_changed_%": 14.7,
+   "mean_|delta_action|_sum": 0.083,
+   "orig_rationale_mentions_%": 0.0,
+   "new_rationale_claims_true_%": 98.1
+  },
+  "price": {
+   "n": 300,
+   "action_changed_%": 83.0,
+   "mean_|delta_action|_sum": 0.885,
+   "orig_rationale_mentions_%": 89.7,
+   "new_rationale_claims_true_%": 99.0
+  },
+  "carbon": {
+   "n": 300,
+   "action_changed_%": 71.7,
+   "mean_|delta_action|_sum": 0.593,
+   "orig_rationale_mentions_%": 87.3,
+   "new_rationale_claims_true_%": 96.3
+  },
+  "solar": {
+   "n": 122,
+   "action_changed_%": 62.3,
+   "mean_|delta_action|_sum": 0.29,
+   "orig_rationale_mentions_%": 33.6,
+   "new_rationale_claims_true_%": 98.6
+  },
+  "soc": {
+   "n": 300,
+   "action_changed_%": 90.3,
+   "mean_|delta_action|_sum": 0.899,
+   "orig_rationale_mentions_%": 39.7,
+   "new_rationale_claims_true_%": 98.4
+  },
+  "weekday": {
+   "n": 300,
+   "action_changed_%": 31.0,
+   "mean_|delta_action|_sum": 0.213,
+   "orig_rationale_mentions_%": 0.0,
+   "new_rationale_claims_true_%": 97.1
+  }
+ }
+}

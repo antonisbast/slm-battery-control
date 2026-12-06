@@ -1,0 +1,3 @@
+action stream,C,G,R,1L,self-consumption,cost (USD),carbon (kgCO2),battery throughput (kWh)
+continuous,0.777,0.811,0.641,0.954,0.807,5544.0,4700.0,29277.0
+"11-token grid (step 20 %, idle 0.10)",0.77,0.849,0.781,0.95,0.764,5493.0,4902.0,24151.0

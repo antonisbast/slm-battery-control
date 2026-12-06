@@ -1,0 +1,72 @@
+# Local-only files
+/thesis/
+/archive/
+/analysis/
+/docs/
+/hf_cards/
+/reports/
+/research_notes/
+/CLAUDE.md
+/FINAL_PIPELINE.md
+/notebooks/01_state_design.ipynb
+/scripts/make_thesis_figures.py
+/scripts/hf_upload.py
+/scripts/rationale_judge_rubric.md
+/spark/queues/
+/spark/README.md
+/spark/setup/*
+!/spark/setup/setup_env.sh
+!/spark/setup/verify_gpu.py
+!/spark/setup/requirements-spark-gpu.txt
+
+# === Models, checkpoints, large files ===
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.gguf
+*.pkl
+checkpoints/
+models/
+ECLIPSE_DGX_inference*
+
+# === Notebook runs and artifacts ===
+notebooks/runs/
+notebooks/artifacts/*
+# The corpus of record and its rationale labels are tracked
+!notebooks/artifacts/sft_datasets
+notebooks/artifacts/sft_datasets/*
+!notebooks/artifacts/sft_datasets/*.jsonl
+
+# === Data: the CityLearn dataset is tracked; other CSVs are generated ===
+*.csv
+*.h5
+*.hdf5
+!results/**/*.csv
+!data/citylearn_datasets/citylearn_challenge_2022_phase_all/*.csv
+# Perturbed-weather variants — regenerate with scripts/make_weather_variants.py
+data/citylearn_datasets/*__*/
+
+# === Tooling ===
+wandb/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+.ipynb_checkpoints/
+.venv/
+.venv312/
+venv/
+env/
+.env
+.env.local
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
